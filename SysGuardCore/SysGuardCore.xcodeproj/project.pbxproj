@@ -1,0 +1,601 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D7511E95302DA2CA0002E50B /* sysguard_metrics.c in Sources */ = {isa = PBXBuildFile; fileRef = D7BC7364302D988C001AF76D /* sysguard_metrics.c */; };
+		D7511EA0302DC0090002E50B /* libSysGuardCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D7BC735C302D970B001AF76D /* libSysGuardCore.a */; };
+		D7511EA4302DC0F40002E50B /* SysGuardEngine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D7511EA3302DC0F40002E50B /* SysGuardEngine.cpp */; };
+		D7511EAD302DC2FD0002E50B /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D7511EAC302DC2FD0002E50B /* main.cpp */; };
+		D7511EB3302DC32A0002E50B /* libSysGuardEngine.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D7511E9A302DBFCC0002E50B /* libSysGuardEngine.a */; };
+		D7511EB4302DC35E0002E50B /* SysGuardEngine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D7511EA3302DC0F40002E50B /* SysGuardEngine.cpp */; };
+		D7BC736C302D9C4D001AF76D /* main.c in Sources */ = {isa = PBXBuildFile; fileRef = D7BC736B302D9C4D001AF76D /* main.c */; };
+		D7BC7372302D9D40001AF76D /* libSysGuardCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D7BC735C302D970B001AF76D /* libSysGuardCore.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D7511E9E302DBFF80002E50B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D7BC7354302D970B001AF76D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D7BC735B302D970B001AF76D;
+			remoteInfo = SysGuardCore;
+		};
+		D7511EB1302DC3220002E50B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D7BC7354302D970B001AF76D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D7511E99302DBFCC0002E50B;
+			remoteInfo = SysGuardEngine;
+		};
+		D7BC7373302D9D74001AF76D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D7BC7354302D970B001AF76D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D7BC735B302D970B001AF76D;
+			remoteInfo = SysGuardCore;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D7511EA8302DC2FD0002E50B /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+		D7BC7367302D9C4C001AF76D /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D7511E9A302DBFCC0002E50B /* libSysGuardEngine.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libSysGuardEngine.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7511EA2302DC0BF0002E50B /* SysGuardSnapshot.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SysGuardSnapshot.hpp; sourceTree = "<group>"; };
+		D7511EA3302DC0F40002E50B /* SysGuardEngine.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = SysGuardEngine.cpp; sourceTree = "<group>"; };
+		D7511EA5302DC2010002E50B /* SysGuardRules.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = SysGuardRules.hpp; sourceTree = "<group>"; };
+		D7511EAA302DC2FD0002E50B /* SysGuardEngineTest */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = SysGuardEngineTest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7511EAC302DC2FD0002E50B /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		D7BC735C302D970B001AF76D /* libSysGuardCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libSysGuardCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7BC7363302D9772001AF76D /* sysguard_metrics.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = sysguard_metrics.h; sourceTree = "<group>"; };
+		D7BC7364302D988C001AF76D /* sysguard_metrics.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = sysguard_metrics.c; sourceTree = "<group>"; };
+		D7BC7369302D9C4C001AF76D /* SysGuardCoreTest */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = SysGuardCoreTest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7BC736B302D9C4D001AF76D /* main.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = main.c; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D7511E98302DBFCC0002E50B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7511EA0302DC0090002E50B /* libSysGuardCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7511EA7302DC2FD0002E50B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7511EB3302DC32A0002E50B /* libSysGuardEngine.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7BC735A302D970B001AF76D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7BC7366302D9C4C001AF76D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7BC7372302D9D40001AF76D /* libSysGuardCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D7511EA1302DC08B0002E50B /* SysGuardEngine */ = {
+			isa = PBXGroup;
+			children = (
+				D7511EA2302DC0BF0002E50B /* SysGuardSnapshot.hpp */,
+				D7511EA3302DC0F40002E50B /* SysGuardEngine.cpp */,
+			);
+			path = SysGuardEngine;
+			sourceTree = "<group>";
+		};
+		D7511EAB302DC2FD0002E50B /* SysGuardEngineTest */ = {
+			isa = PBXGroup;
+			children = (
+				D7511EAC302DC2FD0002E50B /* main.cpp */,
+			);
+			path = SysGuardEngineTest;
+			sourceTree = "<group>";
+		};
+		D7BC7353302D970B001AF76D = {
+			isa = PBXGroup;
+			children = (
+				D7511EA5302DC2010002E50B /* SysGuardRules.hpp */,
+				D7511EA1302DC08B0002E50B /* SysGuardEngine */,
+				D7BC7364302D988C001AF76D /* sysguard_metrics.c */,
+				D7BC7363302D9772001AF76D /* sysguard_metrics.h */,
+				D7BC736A302D9C4D001AF76D /* SysGuardCoreTest */,
+				D7511EAB302DC2FD0002E50B /* SysGuardEngineTest */,
+				D7BC735D302D970B001AF76D /* Products */,
+				D7BC7370302D9CF4001AF76D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D7BC735D302D970B001AF76D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D7BC735C302D970B001AF76D /* libSysGuardCore.a */,
+				D7BC7369302D9C4C001AF76D /* SysGuardCoreTest */,
+				D7511E9A302DBFCC0002E50B /* libSysGuardEngine.a */,
+				D7511EAA302DC2FD0002E50B /* SysGuardEngineTest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D7BC736A302D9C4D001AF76D /* SysGuardCoreTest */ = {
+			isa = PBXGroup;
+			children = (
+				D7BC736B302D9C4D001AF76D /* main.c */,
+			);
+			path = SysGuardCoreTest;
+			sourceTree = "<group>";
+		};
+		D7BC7370302D9CF4001AF76D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		D7511E96302DBFCC0002E50B /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7BC7358302D970B001AF76D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		D7511E99302DBFCC0002E50B /* SysGuardEngine */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7511E9D302DBFCC0002E50B /* Build configuration list for PBXNativeTarget "SysGuardEngine" */;
+			buildPhases = (
+				D7511E96302DBFCC0002E50B /* Headers */,
+				D7511E97302DBFCC0002E50B /* Sources */,
+				D7511E98302DBFCC0002E50B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7511E9F302DBFF80002E50B /* PBXTargetDependency */,
+			);
+			name = SysGuardEngine;
+			productName = SysGuardEngine;
+			productReference = D7511E9A302DBFCC0002E50B /* libSysGuardEngine.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		D7511EA9302DC2FD0002E50B /* SysGuardEngineTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7511EAE302DC2FD0002E50B /* Build configuration list for PBXNativeTarget "SysGuardEngineTest" */;
+			buildPhases = (
+				D7511EA6302DC2FD0002E50B /* Sources */,
+				D7511EA7302DC2FD0002E50B /* Frameworks */,
+				D7511EA8302DC2FD0002E50B /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7511EB2302DC3220002E50B /* PBXTargetDependency */,
+			);
+			name = SysGuardEngineTest;
+			productName = SysGuardEngineTest;
+			productReference = D7511EAA302DC2FD0002E50B /* SysGuardEngineTest */;
+			productType = "com.apple.product-type.tool";
+		};
+		D7BC735B302D970B001AF76D /* SysGuardCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7BC7360302D970B001AF76D /* Build configuration list for PBXNativeTarget "SysGuardCore" */;
+			buildPhases = (
+				D7BC7358302D970B001AF76D /* Headers */,
+				D7BC7359302D970B001AF76D /* Sources */,
+				D7BC735A302D970B001AF76D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SysGuardCore;
+			productName = SysGuardCore;
+			productReference = D7BC735C302D970B001AF76D /* libSysGuardCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		D7BC7368302D9C4C001AF76D /* SysGuardCoreTest */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7BC736D302D9C4D001AF76D /* Build configuration list for PBXNativeTarget "SysGuardCoreTest" */;
+			buildPhases = (
+				D7BC7365302D9C4C001AF76D /* Sources */,
+				D7BC7366302D9C4C001AF76D /* Frameworks */,
+				D7BC7367302D9C4C001AF76D /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7BC7374302D9D74001AF76D /* PBXTargetDependency */,
+			);
+			name = SysGuardCoreTest;
+			productName = SysGuardCoreTest;
+			productReference = D7BC7369302D9C4C001AF76D /* SysGuardCoreTest */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D7BC7354302D970B001AF76D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					D7511E99302DBFCC0002E50B = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					D7511EA9302DC2FD0002E50B = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					D7BC735B302D970B001AF76D = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					D7BC7368302D9C4C001AF76D = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = D7BC7357302D970B001AF76D /* Build configuration list for PBXProject "SysGuardCore" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D7BC7353302D970B001AF76D;
+			productRefGroup = D7BC735D302D970B001AF76D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D7BC735B302D970B001AF76D /* SysGuardCore */,
+				D7BC7368302D9C4C001AF76D /* SysGuardCoreTest */,
+				D7511E99302DBFCC0002E50B /* SysGuardEngine */,
+				D7511EA9302DC2FD0002E50B /* SysGuardEngineTest */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D7511E97302DBFCC0002E50B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7511EA4302DC0F40002E50B /* SysGuardEngine.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7511EA6302DC2FD0002E50B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7511EAD302DC2FD0002E50B /* main.cpp in Sources */,
+				D7511EB4302DC35E0002E50B /* SysGuardEngine.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7BC7359302D970B001AF76D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7511E95302DA2CA0002E50B /* sysguard_metrics.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7BC7365302D9C4C001AF76D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7BC736C302D9C4D001AF76D /* main.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D7511E9F302DBFF80002E50B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D7BC735B302D970B001AF76D /* SysGuardCore */;
+			targetProxy = D7511E9E302DBFF80002E50B /* PBXContainerItemProxy */;
+		};
+		D7511EB2302DC3220002E50B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D7511E99302DBFCC0002E50B /* SysGuardEngine */;
+			targetProxy = D7511EB1302DC3220002E50B /* PBXContainerItemProxy */;
+		};
+		D7BC7374302D9D74001AF76D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D7BC735B302D970B001AF76D /* SysGuardCore */;
+			targetProxy = D7BC7373302D9D74001AF76D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D7511E9B302DBFCC0002E50B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				EXECUTABLE_PREFIX = lib;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D7511E9C302DBFCC0002E50B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				EXECUTABLE_PREFIX = lib;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		D7511EAF302DC2FD0002E50B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		D7511EB0302DC2FD0002E50B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		D7BC735E302D970B001AF76D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		D7BC735F302D970B001AF76D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		D7BC7361302D970B001AF76D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				EXECUTABLE_PREFIX = lib;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		D7BC7362302D970B001AF76D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				EXECUTABLE_PREFIX = lib;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		D7BC736E302D9C4D001AF76D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				LIBRARY_SEARCH_PATHS = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		D7BC736F302D9C4D001AF76D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				LIBRARY_SEARCH_PATHS = "";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D7511E9D302DBFCC0002E50B /* Build configuration list for PBXNativeTarget "SysGuardEngine" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7511E9B302DBFCC0002E50B /* Debug */,
+				D7511E9C302DBFCC0002E50B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7511EAE302DC2FD0002E50B /* Build configuration list for PBXNativeTarget "SysGuardEngineTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7511EAF302DC2FD0002E50B /* Debug */,
+				D7511EB0302DC2FD0002E50B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7BC7357302D970B001AF76D /* Build configuration list for PBXProject "SysGuardCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7BC735E302D970B001AF76D /* Debug */,
+				D7BC735F302D970B001AF76D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7BC7360302D970B001AF76D /* Build configuration list for PBXNativeTarget "SysGuardCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7BC7361302D970B001AF76D /* Debug */,
+				D7BC7362302D970B001AF76D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7BC736D302D9C4D001AF76D /* Build configuration list for PBXNativeTarget "SysGuardCoreTest" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7BC736E302D9C4D001AF76D /* Debug */,
+				D7BC736F302D9C4D001AF76D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D7BC7354302D970B001AF76D /* Project object */;
+}

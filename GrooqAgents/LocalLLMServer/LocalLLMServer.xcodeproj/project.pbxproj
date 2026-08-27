@@ -1,0 +1,411 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D7522DF62FFBA7D500B24447 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7522DF52FFBA7D500B24447 /* main.swift */; };
+		D7522E082FFBAC4200B24447 /* libggml-cpu.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E002FFBAC4100B24447 /* libggml-cpu.dylib */; };
+		D7522E092FFBAC4200B24447 /* libggml-metal.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E012FFBAC4100B24447 /* libggml-metal.dylib */; };
+		D7522E0A2FFBAC4200B24447 /* libggml.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E022FFBAC4100B24447 /* libggml.dylib */; };
+		D7522E0B2FFBAC4200B24447 /* libggml-base.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E032FFBAC4100B24447 /* libggml-base.dylib */; };
+		D7522E0C2FFBAC4200B24447 /* libggml-blas.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E042FFBAC4100B24447 /* libggml-blas.dylib */; };
+		D7522E0D2FFBAC4200B24447 /* libllama-common.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E052FFBAC4200B24447 /* libllama-common.dylib */; };
+		D7522E0E2FFBAC4200B24447 /* libmtmd.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E062FFBAC4200B24447 /* libmtmd.dylib */; };
+		D7522E0F2FFBAC4200B24447 /* libllama.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E072FFBAC4200B24447 /* libllama.dylib */; };
+		D7522E142FFBAD4300B24447 /* LlamaBridge.mm in Sources */ = {isa = PBXBuildFile; fileRef = D7522E132FFBAD4300B24447 /* LlamaBridge.mm */; };
+		D7522E262FFBB13900B24447 /* libmtmd.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E162FFBB13800B24447 /* libmtmd.0.dylib */; };
+		D7522E272FFBB13900B24447 /* libggml-cpu.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E172FFBB13800B24447 /* libggml-cpu.0.dylib */; };
+		D7522E282FFBB13900B24447 /* libggml-metal.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E182FFBB13800B24447 /* libggml-metal.0.dylib */; };
+		D7522E292FFBB13900B24447 /* libggml-blas.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E192FFBB13800B24447 /* libggml-blas.0.dylib */; };
+		D7522E2A2FFBB13900B24447 /* libggml.0.15.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E1A2FFBB13800B24447 /* libggml.0.15.3.dylib */; };
+		D7522E2B2FFBB13900B24447 /* libmtmd.0.0.9883.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E1B2FFBB13800B24447 /* libmtmd.0.0.9883.dylib */; };
+		D7522E2C2FFBB13900B24447 /* libggml.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E1C2FFBB13800B24447 /* libggml.0.dylib */; };
+		D7522E2D2FFBB13900B24447 /* libggml-base.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E1D2FFBB13900B24447 /* libggml-base.0.dylib */; };
+		D7522E2E2FFBB13900B24447 /* libggml-blas.0.15.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E1E2FFBB13900B24447 /* libggml-blas.0.15.3.dylib */; };
+		D7522E2F2FFBB13900B24447 /* libllama.0.0.9883.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E1F2FFBB13900B24447 /* libllama.0.0.9883.dylib */; };
+		D7522E302FFBB13900B24447 /* libggml-metal.0.15.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E202FFBB13900B24447 /* libggml-metal.0.15.3.dylib */; };
+		D7522E312FFBB13900B24447 /* libllama-common.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E212FFBB13900B24447 /* libllama-common.0.dylib */; };
+		D7522E322FFBB13900B24447 /* libggml-base.0.15.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E222FFBB13900B24447 /* libggml-base.0.15.3.dylib */; };
+		D7522E332FFBB13900B24447 /* libggml-cpu.0.15.3.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E232FFBB13900B24447 /* libggml-cpu.0.15.3.dylib */; };
+		D7522E342FFBB13900B24447 /* libllama.0.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E242FFBB13900B24447 /* libllama.0.dylib */; };
+		D7522E352FFBB13900B24447 /* libllama-common.0.0.9883.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = D7522E252FFBB13900B24447 /* libllama-common.0.0.9883.dylib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		D7522DF22FFBA7D500B24447 /* LocalLLMServer */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = LocalLLMServer; sourceTree = BUILT_PRODUCTS_DIR; };
+		D7522DF52FFBA7D500B24447 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		D7522DFC2FFBA9F700B24447 /* llama-libs */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "llama-libs"; sourceTree = SOURCE_ROOT; };
+		D7522DFD2FFBAA0C00B24447 /* llama.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = llama.h; path = "llama-headers/llama.h"; sourceTree = SOURCE_ROOT; };
+		D7522E002FFBAC4100B24447 /* libggml-cpu.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-cpu.dylib"; path = "llama-libs/libggml-cpu.dylib"; sourceTree = "<group>"; };
+		D7522E012FFBAC4100B24447 /* libggml-metal.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-metal.dylib"; path = "llama-libs/libggml-metal.dylib"; sourceTree = "<group>"; };
+		D7522E022FFBAC4100B24447 /* libggml.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libggml.dylib; path = "llama-libs/libggml.dylib"; sourceTree = "<group>"; };
+		D7522E032FFBAC4100B24447 /* libggml-base.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-base.dylib"; path = "llama-libs/libggml-base.dylib"; sourceTree = "<group>"; };
+		D7522E042FFBAC4100B24447 /* libggml-blas.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-blas.dylib"; path = "llama-libs/libggml-blas.dylib"; sourceTree = "<group>"; };
+		D7522E052FFBAC4200B24447 /* libllama-common.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libllama-common.dylib"; path = "llama-libs/libllama-common.dylib"; sourceTree = "<group>"; };
+		D7522E062FFBAC4200B24447 /* libmtmd.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libmtmd.dylib; path = "llama-libs/libmtmd.dylib"; sourceTree = "<group>"; };
+		D7522E072FFBAC4200B24447 /* libllama.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libllama.dylib; path = "llama-libs/libllama.dylib"; sourceTree = "<group>"; };
+		D7522E102FFBACFF00B24447 /* LocalLLMServer-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "LocalLLMServer-Bridging-Header.h"; sourceTree = "<group>"; };
+		D7522E132FFBAD4300B24447 /* LlamaBridge.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = LlamaBridge.mm; sourceTree = "<group>"; };
+		D7522E152FFBADCC00B24447 /* LlamaBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LlamaBridge.h; sourceTree = "<group>"; };
+		D7522E162FFBB13800B24447 /* libmtmd.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libmtmd.0.dylib; path = "llama-libs/libmtmd.0.dylib"; sourceTree = "<group>"; };
+		D7522E172FFBB13800B24447 /* libggml-cpu.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-cpu.0.dylib"; path = "llama-libs/libggml-cpu.0.dylib"; sourceTree = "<group>"; };
+		D7522E182FFBB13800B24447 /* libggml-metal.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-metal.0.dylib"; path = "llama-libs/libggml-metal.0.dylib"; sourceTree = "<group>"; };
+		D7522E192FFBB13800B24447 /* libggml-blas.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-blas.0.dylib"; path = "llama-libs/libggml-blas.0.dylib"; sourceTree = "<group>"; };
+		D7522E1A2FFBB13800B24447 /* libggml.0.15.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libggml.0.15.3.dylib; path = "llama-libs/libggml.0.15.3.dylib"; sourceTree = "<group>"; };
+		D7522E1B2FFBB13800B24447 /* libmtmd.0.0.9883.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libmtmd.0.0.9883.dylib; path = "llama-libs/libmtmd.0.0.9883.dylib"; sourceTree = "<group>"; };
+		D7522E1C2FFBB13800B24447 /* libggml.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libggml.0.dylib; path = "llama-libs/libggml.0.dylib"; sourceTree = "<group>"; };
+		D7522E1D2FFBB13900B24447 /* libggml-base.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-base.0.dylib"; path = "llama-libs/libggml-base.0.dylib"; sourceTree = "<group>"; };
+		D7522E1E2FFBB13900B24447 /* libggml-blas.0.15.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-blas.0.15.3.dylib"; path = "llama-libs/libggml-blas.0.15.3.dylib"; sourceTree = "<group>"; };
+		D7522E1F2FFBB13900B24447 /* libllama.0.0.9883.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libllama.0.0.9883.dylib; path = "llama-libs/libllama.0.0.9883.dylib"; sourceTree = "<group>"; };
+		D7522E202FFBB13900B24447 /* libggml-metal.0.15.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-metal.0.15.3.dylib"; path = "llama-libs/libggml-metal.0.15.3.dylib"; sourceTree = "<group>"; };
+		D7522E212FFBB13900B24447 /* libllama-common.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libllama-common.0.dylib"; path = "llama-libs/libllama-common.0.dylib"; sourceTree = "<group>"; };
+		D7522E222FFBB13900B24447 /* libggml-base.0.15.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-base.0.15.3.dylib"; path = "llama-libs/libggml-base.0.15.3.dylib"; sourceTree = "<group>"; };
+		D7522E232FFBB13900B24447 /* libggml-cpu.0.15.3.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libggml-cpu.0.15.3.dylib"; path = "llama-libs/libggml-cpu.0.15.3.dylib"; sourceTree = "<group>"; };
+		D7522E242FFBB13900B24447 /* libllama.0.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libllama.0.dylib; path = "llama-libs/libllama.0.dylib"; sourceTree = "<group>"; };
+		D7522E252FFBB13900B24447 /* libllama-common.0.0.9883.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = "libllama-common.0.0.9883.dylib"; path = "llama-libs/libllama-common.0.0.9883.dylib"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D7522DEF2FFBA7D500B24447 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7522E262FFBB13900B24447 /* libmtmd.0.dylib in Frameworks */,
+				D7522E272FFBB13900B24447 /* libggml-cpu.0.dylib in Frameworks */,
+				D7522E282FFBB13900B24447 /* libggml-metal.0.dylib in Frameworks */,
+				D7522E292FFBB13900B24447 /* libggml-blas.0.dylib in Frameworks */,
+				D7522E2A2FFBB13900B24447 /* libggml.0.15.3.dylib in Frameworks */,
+				D7522E2B2FFBB13900B24447 /* libmtmd.0.0.9883.dylib in Frameworks */,
+				D7522E2C2FFBB13900B24447 /* libggml.0.dylib in Frameworks */,
+				D7522E2D2FFBB13900B24447 /* libggml-base.0.dylib in Frameworks */,
+				D7522E2E2FFBB13900B24447 /* libggml-blas.0.15.3.dylib in Frameworks */,
+				D7522E2F2FFBB13900B24447 /* libllama.0.0.9883.dylib in Frameworks */,
+				D7522E302FFBB13900B24447 /* libggml-metal.0.15.3.dylib in Frameworks */,
+				D7522E312FFBB13900B24447 /* libllama-common.0.dylib in Frameworks */,
+				D7522E322FFBB13900B24447 /* libggml-base.0.15.3.dylib in Frameworks */,
+				D7522E332FFBB13900B24447 /* libggml-cpu.0.15.3.dylib in Frameworks */,
+				D7522E342FFBB13900B24447 /* libllama.0.dylib in Frameworks */,
+				D7522E352FFBB13900B24447 /* libllama-common.0.0.9883.dylib in Frameworks */,
+				D7522E0B2FFBAC4200B24447 /* libggml-base.dylib in Frameworks */,
+				D7522E0C2FFBAC4200B24447 /* libggml-blas.dylib in Frameworks */,
+				D7522E082FFBAC4200B24447 /* libggml-cpu.dylib in Frameworks */,
+				D7522E092FFBAC4200B24447 /* libggml-metal.dylib in Frameworks */,
+				D7522E0A2FFBAC4200B24447 /* libggml.dylib in Frameworks */,
+				D7522E0D2FFBAC4200B24447 /* libllama-common.dylib in Frameworks */,
+				D7522E0F2FFBAC4200B24447 /* libllama.dylib in Frameworks */,
+				D7522E0E2FFBAC4200B24447 /* libmtmd.dylib in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D7522DE92FFBA7D500B24447 = {
+			isa = PBXGroup;
+			children = (
+				D7522DF42FFBA7D500B24447 /* LocalLLMServer */,
+				D7522DF32FFBA7D500B24447 /* Products */,
+				D7522DFE2FFBAB3C00B24447 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		D7522DF32FFBA7D500B24447 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D7522DF22FFBA7D500B24447 /* LocalLLMServer */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D7522DF42FFBA7D500B24447 /* LocalLLMServer */ = {
+			isa = PBXGroup;
+			children = (
+				D7522DFD2FFBAA0C00B24447 /* llama.h */,
+				D7522DFC2FFBA9F700B24447 /* llama-libs */,
+				D7522DF52FFBA7D500B24447 /* main.swift */,
+				D7522E152FFBADCC00B24447 /* LlamaBridge.h */,
+				D7522E132FFBAD4300B24447 /* LlamaBridge.mm */,
+				D7522E102FFBACFF00B24447 /* LocalLLMServer-Bridging-Header.h */,
+			);
+			path = LocalLLMServer;
+			sourceTree = "<group>";
+		};
+		D7522DFE2FFBAB3C00B24447 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D7522E222FFBB13900B24447 /* libggml-base.0.15.3.dylib */,
+				D7522E1D2FFBB13900B24447 /* libggml-base.0.dylib */,
+				D7522E1E2FFBB13900B24447 /* libggml-blas.0.15.3.dylib */,
+				D7522E192FFBB13800B24447 /* libggml-blas.0.dylib */,
+				D7522E232FFBB13900B24447 /* libggml-cpu.0.15.3.dylib */,
+				D7522E172FFBB13800B24447 /* libggml-cpu.0.dylib */,
+				D7522E202FFBB13900B24447 /* libggml-metal.0.15.3.dylib */,
+				D7522E182FFBB13800B24447 /* libggml-metal.0.dylib */,
+				D7522E1A2FFBB13800B24447 /* libggml.0.15.3.dylib */,
+				D7522E1C2FFBB13800B24447 /* libggml.0.dylib */,
+				D7522E252FFBB13900B24447 /* libllama-common.0.0.9883.dylib */,
+				D7522E212FFBB13900B24447 /* libllama-common.0.dylib */,
+				D7522E1F2FFBB13900B24447 /* libllama.0.0.9883.dylib */,
+				D7522E242FFBB13900B24447 /* libllama.0.dylib */,
+				D7522E1B2FFBB13800B24447 /* libmtmd.0.0.9883.dylib */,
+				D7522E162FFBB13800B24447 /* libmtmd.0.dylib */,
+				D7522E032FFBAC4100B24447 /* libggml-base.dylib */,
+				D7522E042FFBAC4100B24447 /* libggml-blas.dylib */,
+				D7522E002FFBAC4100B24447 /* libggml-cpu.dylib */,
+				D7522E012FFBAC4100B24447 /* libggml-metal.dylib */,
+				D7522E022FFBAC4100B24447 /* libggml.dylib */,
+				D7522E052FFBAC4200B24447 /* libllama-common.dylib */,
+				D7522E072FFBAC4200B24447 /* libllama.dylib */,
+				D7522E062FFBAC4200B24447 /* libmtmd.dylib */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D7522DF12FFBA7D500B24447 /* LocalLLMServer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D7522DF92FFBA7D500B24447 /* Build configuration list for PBXNativeTarget "LocalLLMServer" */;
+			buildPhases = (
+				D7522DEE2FFBA7D500B24447 /* Sources */,
+				D7522DEF2FFBA7D500B24447 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LocalLLMServer;
+			productName = LocalLLMServer;
+			productReference = D7522DF22FFBA7D500B24447 /* LocalLLMServer */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D7522DEA2FFBA7D500B24447 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					D7522DF12FFBA7D500B24447 = {
+						CreatedOnToolsVersion = 15.2;
+						LastSwiftMigration = 1520;
+					};
+				};
+			};
+			buildConfigurationList = D7522DED2FFBA7D500B24447 /* Build configuration list for PBXProject "LocalLLMServer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D7522DE92FFBA7D500B24447;
+			productRefGroup = D7522DF32FFBA7D500B24447 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D7522DF12FFBA7D500B24447 /* LocalLLMServer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D7522DEE2FFBA7D500B24447 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7522E142FFBAD4300B24447 /* LlamaBridge.mm in Sources */,
+				D7522DF62FFBA7D500B24447 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		D7522DF72FFBA7D500B24447 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D7522DF82FFBA7D500B24447 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D7522DFA2FFBA7D500B24447 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/LocalLLMServer/llama-headers";
+				LD_RUNPATH_SEARCH_PATHS = "/Volumes/Data/SwiftR&D/GrooqAgents/LocalLLMServer/llama-libs";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/llama-libs",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "LocalLLMServer/LocalLLMServer-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D7522DFB2FFBA7D500B24447 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "$(PROJECT_DIR)/LocalLLMServer/llama-headers";
+				LD_RUNPATH_SEARCH_PATHS = "/Volumes/Data/SwiftR&D/GrooqAgents/LocalLLMServer/llama-libs";
+				LIBRARY_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/llama-libs",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "LocalLLMServer/LocalLLMServer-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D7522DED2FFBA7D500B24447 /* Build configuration list for PBXProject "LocalLLMServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7522DF72FFBA7D500B24447 /* Debug */,
+				D7522DF82FFBA7D500B24447 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D7522DF92FFBA7D500B24447 /* Build configuration list for PBXNativeTarget "LocalLLMServer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7522DFA2FFBA7D500B24447 /* Debug */,
+				D7522DFB2FFBA7D500B24447 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D7522DEA2FFBA7D500B24447 /* Project object */;
+}
